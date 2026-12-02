@@ -38,7 +38,7 @@ const partners = [
 
 const teamGroups = [
   { label: 'STRATEGY & DATA ANALYTICS', tone: 'blue', people: [['jose.webp', 'Jose Miranda'], ['felix.webp', 'Félix Rizo', '50% 20%'], ['sebastian.webp', 'Sebastián Morales', '50% 30%'], ['jorge.webp', 'Jorge Rodríguez', '50% 20%']] },
-  { label: 'INNOVATIVE MEDIA SOLUTIONS', tone: 'violet', people: [['patricia.webp', 'Patricia Martínez', '50% 20%'], ['juanpablo.webp', 'Juan Pablo Millán', '50% 4%', 2.6], ['maricela.webp', 'Maricela García', '50% 25%']] },
+  { label: 'INNOVATIVE MEDIA SOLUTIONS', tone: 'violet', people: [['patricia.webp', 'Patricia Martínez', '50% 20%'], ['maricela.webp', 'Maricela García', '50% 25%']] },
   { label: 'DIGITAL & CREATIVE MEDIA', tone: 'rose', people: [['carolina.webp', 'Carolina Anaya', '50% 15%'], ['eugenio.webp', 'Eugenio Lamadrid', '50% 35%']] },
 ]
 

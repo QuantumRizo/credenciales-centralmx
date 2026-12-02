@@ -38,12 +38,6 @@ const About = () => {
       area: 'Innovative Media'
     },
     {
-      name: 'Juan Pablo Millán',
-      alias: 'JP',
-      role: 'Head of Strategy & Operations',
-      area: 'Commercial'
-    },
-    {
       name: 'Carolina Anaya',
       alias: 'Caro',
       role: 'Head of Digital & Creative Media',
